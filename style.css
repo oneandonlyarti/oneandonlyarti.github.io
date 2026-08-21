@@ -1,0 +1,50 @@
+.press-button {
+    display: block;
+    margin: 0 auto;
+    padding: 10px 28px;
+    background-color: #6f9b72;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+#main {
+    background-color: red
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+    background-color: #a4a8af;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.dark-theme {
+    background-color: #172a46;
+}
+
+.container {
+    text-align: center;
+}
+
+h1 {
+    color: white;
+    font-size: 32px;
+    margin-bottom: 25px;
+}
+
+.picture-slot {
+    width: 500px;
+    height: 700px;
+    border-radius: 12px;
+    object-fit: cover;
+}
+
+.form-label {
+    color: white
+}
