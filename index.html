@@ -46,6 +46,11 @@
             border-radius: 12px;
             object-fit: cover;
         }
+
+        .form-label {
+            color: white
+        }
+        
     </style>
 </head>
 
@@ -54,8 +59,16 @@
     <div class="container">
         <h1>cool picture</h1>
 
-        <img class="picture-slot" src="picture1.png" alt="Cool picture">
+        <img class="picture-slot" src="picture1.png" alt="Cool picture"
+        >
         <button class="press-button">Press me!</button>
+
+        <form>
+            <label class="form-label"> How old are you?</label>
+            <input type="date">
+            <button type="submit">Send</button>
+        </form>
+        <textarea>Type something!</textarea>
     </div>
 
 </body>
