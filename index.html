@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Cool Picture</title>
     <link rel="stylesheet" href="style.css">
-    <script src="index.js"></script>
+    <script src="index.js" defer></script>
 </head>
 
 <body>
@@ -15,11 +15,13 @@
 
         <img class="picture-slot" src="picture1.png" alt="Cool picture"
         >
-        <button id="main" class="press-button" onclick="clicks()">Press me!</button>
-        <button class="press-button" onclick="count()">Press me! 2</button>
+        <button id="main" class="press-button" onclick="clicks()">Light theme</button>
+        <button id="secondbutton" class="press-button" onclick="count()">Increase</button>
 
         <input type="text" disabled id="counnter" value="0">
+
+        <input id="sldr" type="range" min="0" max="10" value="1">
     </div>
 
 </body>
-</html>
+</html> 

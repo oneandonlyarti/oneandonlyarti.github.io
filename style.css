@@ -1,4 +1,4 @@
-.press-button {
+#secondbutton {
     display: block;
     margin: 0 auto;
     padding: 10px 28px;
@@ -11,21 +11,30 @@
 }
 
 #main {
-    background-color: red
+    background-color: red;
+    display: block;
+    margin: 0 auto;
+    padding: 10px 28px;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 18px;
+    cursor: pointer;
+    
 }
 
 body {
     margin: 0;
     min-height: 100vh;
     font-family: Arial, sans-serif;
-    background-color: #a4a8af;
+    background-color: #1F1F1E;
     display: flex;
     justify-content: center;
     align-items: center;
 }
 
 .dark-theme {
-    background-color: #172a46;
+    background-color: #E2E0DD
 }
 
 .container {
@@ -43,6 +52,7 @@ h1 {
     height: 700px;
     border-radius: 12px;
     object-fit: cover;
+    opacity: 1;
 }
 
 .form-label {

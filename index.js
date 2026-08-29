@@ -1,12 +1,18 @@
 const buttons = document.getElementsByClassName("press-button")
+const slider = document.getElementById("sldr")
+
+let picture = document.getElementsByClassName("picture-slot")
+let pictureopacity = picture.opacity
+let slidervalue = slider.value
+let c = 0
+
+slider.value = 0
+pictureopacity = slidervalue
 
 const clicks = function() {
     console.log(buttons);
-    document.getElementsByClassName("press-button")[1].textContent = 'lol'
     document.body.classList.toggle("dark-theme")
 }
-
-let c = 0
 
 function count() {
     document.getElementById("counnter").value = c;
